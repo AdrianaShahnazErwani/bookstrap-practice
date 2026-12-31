@@ -1,0 +1,92 @@
+/* ==========================================
+   STEP 8: CUSTOM CSS FOR KOPI KITA CAFE
+   ========================================== */
+
+
+/* 1. Custom Brand Colors */
+
+:root {
+    --coffee-dark: #2c1e16;
+    --coffee-brown: #6f4e37;
+    --coffee-gold: #d9a05b;
+    --coffee-gold-hover: #c78d46;
+}
+
+
+/* 2. Sticky Navbar Scroll Offset */
+
+section {
+    scroll-margin-top: 70px;
+}
+
+
+/* 3. Hero Section */
+
+.hero-section {
+    min-height: 60vh;
+
+    background: linear-gradient(
+        135deg,
+        var(--coffee-dark),
+        var(--coffee-brown)
+    );
+}
+
+
+/* 4. Custom Coffee Button */
+
+.btn-coffee {
+    background-color: var(--coffee-gold);
+    border-color: var(--coffee-gold);
+    color: var(--coffee-dark);
+}
+
+
+/* 5. Button Hover Effect */
+
+.btn-coffee:hover,
+.btn-coffee:focus {
+    background-color: var(--coffee-gold-hover);
+    border-color: var(--coffee-gold-hover);
+    color: #1a110c;
+}
+
+
+/* 6. Coffee Price Badge */
+
+.bg-coffee {
+    background-color: var(--coffee-brown);
+    color: #ffffff;
+}
+
+
+/* 7. Menu Card Animation */
+
+.menu-card {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+
+/* 8. Menu Card Hover Effect */
+
+.menu-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 0.75rem 1.5rem
+                rgba(0, 0, 0, 0.12) !important;
+}
+
+
+/* 9. Menu Image Animation */
+
+.menu-card .ratio img {
+    transition: transform 0.35s ease;
+}
+
+
+/* 10. Menu Image Zoom Effect */
+
+.menu-card:hover .ratio img {
+    transform: scale(1.06);
+}
